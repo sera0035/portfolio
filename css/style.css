@@ -1,0 +1,55 @@
+/* custom theme tokens and bootstrap variable overrides */
+:root {
+  --brand-accent: #ff4d2d;
+  --brand-surface: #141416;
+  --brand-panel: #1e1e22;
+  --brand-ink: #f7f7f9;
+  --bs-primary: var(--brand-accent);
+  --bs-body-bg: var(--brand-surface);
+  --bs-body-color: var(--brand-ink);
+  --bs-link-color: #ff7a61;
+  --bs-font-sans-serif: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* base page styling */
+body {
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  font-family: var(--bs-font-sans-serif);
+}
+
+/* display font for headings and navbar brand */
+h1, h2, h3, .navbar-brand {
+  font-family: "Space Grotesk", var(--bs-font-sans-serif);
+}
+
+/* hide skip link off-screen until tabbed into focus */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--bs-primary);
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  z-index: 1050;
+  font-weight: 600;
+}
+
+/* bring skip link into view on keyboard focus */
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+/* clear keyboard focus ring for accessibility */
+:focus-visible {
+  outline: 3px solid var(--bs-link-color);
+  outline-offset: 2px;
+}
+
+/* dark card panels matching the surface palette */
+.card {
+  background-color: var(--brand-panel);
+  color: var(--bs-body-color);
+  border-color: rgba(255, 255, 255, 0.12);
+}
