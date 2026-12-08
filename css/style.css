@@ -73,3 +73,10 @@ h3,
   object-fit: cover;
   object-position: 50% 20%;
 }
+
+/* respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated {
+    animation: none !important;
+  }
+}

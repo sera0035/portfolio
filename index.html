@@ -30,6 +30,11 @@
         "@type": "Person",
         "name": "Your Name",
         "image": "images/portrait.webp",
+        "email": "mailto:hello@example-portfolio.ca",
+        "sameAs": [
+          "https://github.com/your-username",
+          "https://instagram.com/your_imd_studio"
+        ],
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Ottawa",
@@ -134,6 +139,18 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   >GitHub</a
+                >
+                <a
+                  class="btn btn-outline-light"
+                  href="https://instagram.com/your_imd_studio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Instagram</a
+                >
+                <a
+                  class="btn btn-outline-light"
+                  href="mailto:hello@example-portfolio.ca"
+                  >Email Me</a
                 >
               </div>
             </div>
@@ -272,11 +289,71 @@
           </div>
         </div>
       </section>
+
+      <!-- skills section matching navbar link -->
+      <section id="skills" class="py-5" aria-labelledby="skills-heading">
+        <div class="container">
+          <h2 id="skills-heading" class="mb-4">Skills &amp; Tools</h2>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 p-3">
+                <h3 class="h6 card-title">Brand &amp; Print</h3>
+                <p class="card-text small text-secondary mb-0">
+                  Illustrator, InDesign, vector marks, typography, and layout.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 p-3">
+                <h3 class="h6 card-title">Motion &amp; Video</h3>
+                <p class="card-text small text-secondary mb-0">
+                  After Effects, kinetic graphics, and visual storytelling.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 p-3">
+                <h3 class="h6 card-title">Photography</h3>
+                <p class="card-text small text-secondary mb-0">
+                  Portraits, lighting, tonal grading, and double exposures.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 p-3">
+                <h3 class="h6 card-title">UI/UX &amp; Front-End</h3>
+                <p class="card-text small text-secondary mb-0">
+                  Responsive HTML, CSS/Bootstrap, JavaScript, and user flows.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="py-4 border-top">
-      <div class="container">
+      <div
+        class="container d-flex flex-wrap justify-content-between align-items-center gap-3"
+      >
         <p class="mb-0">&copy; 2026 Portfolio. Built with Bootstrap.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="mailto:hello@example-portfolio.ca"
+            >hello@example-portfolio.ca</a
+          >
+          <a
+            href="https://instagram.com/your_imd_studio"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+          <a
+            href="https://github.com/your-username"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+        </div>
       </div>
     </footer>
 
