@@ -19,7 +19,10 @@ body {
 }
 
 /* display font for headings and navbar brand */
-h1, h2, h3, .navbar-brand {
+h1,
+h2,
+h3,
+.navbar-brand {
   font-family: "Space Grotesk", var(--bs-font-sans-serif);
 }
 
@@ -52,4 +55,21 @@ h1, h2, h3, .navbar-brand {
   background-color: var(--brand-panel);
   color: var(--bs-body-color);
   border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* hero portrait framing */
+.hero-portrait {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 25%;
+  border: 2px solid var(--brand-accent);
+}
+
+/* consistent framing for portrait photography gallery tiles */
+.portrait-tile {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: 50% 20%;
 }
